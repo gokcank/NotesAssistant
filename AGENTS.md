@@ -21,6 +21,7 @@ Android notes + checklist app (Kotlin, Jetpack Compose, Room, Google Drive app-d
 - README is bilingual (EN + TR); keep both halves in sync.
 
 ## Status (as of 2026-11-07)
+- Project status: **paused** (set 2026-11-18; source of truth: the brain page).
 - v1.0.0 (versionCode 1). Last change 2026-08-30 (CI + lint fixes). Not on Play as of 2026-07-12. Overall status unknown.
 
 ## Open items
